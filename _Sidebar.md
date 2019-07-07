@@ -6,6 +6,7 @@
   * [CORS](https://github.com/twzhangyang/RestAirline/wiki/CORS)
   * [Logging](https://github.com/twzhangyang/RestAirline/wiki/NLog)
   * [Swagger](https://github.com/twzhangyang/RestAirline/wiki/Swagger)
+  * [Application Insights](https://github.com/twzhangyang/RestAirline/wiki/AppInsights)
   * [Validation](https://github.com/twzhangyang/RestAirline/wiki/validation)
   * [API Tests](https://github.com/twzhangyang/RestAirline/wiki/apitests)
 
