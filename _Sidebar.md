@@ -11,15 +11,20 @@
   * [Validation](https://github.com/twzhangyang/RestAirline/wiki/validation)
   * [API Tests](https://github.com/twzhangyang/RestAirline/wiki/apitests)
 
+* Docker & Docker-compose
+  * [Docker](https://github.com/twzhangyang/RestAirline/wiki/docker)
+
 * Hypermedia API
 
 * EntityFramework ReadModel
 
 * UnitTests
 
-* Docker & Docker-compose
-
 * K8s
+
+* DDD
+
+* Domain
 
 
 
