@@ -20,4 +20,4 @@ public class MongoDbReadModelModule : IModule
 
 ```
 
-For testing we used [Mongo2Go](https://github.com/Mongo2Go/Mongo2Go), please take a look at `https://github.com/Mongo2Go/Mongo2Go` How tests work.
+For testing we used [Mongo2Go](https://github.com/Mongo2Go/Mongo2Go), please take a look at `RestAirline.ReadModel.MongoDB.Tests` How tests work.
